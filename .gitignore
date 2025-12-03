@@ -1,0 +1,24 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Java / Spring
+backend/target/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# Environment files
+*.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
